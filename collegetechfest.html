@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html>
+    <head>
+       
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="TechFest 2026 is a premier technology festival that brings together innovators, entrepreneurs, and tech enthusiasts from around the world. Join us for a week of inspiring talks, hands-on workshops, and networking opportunities.">
+        <meta name="author" content="TechFest team">
+     <title>
+            TechFest26
+        </title>
+        <style>
+            * {
+                box-sizing: border-box;
+            }
+            body {
+                margin: 0;
+                font-family: Arial, sans-serif;
+                background-color: #d8eafb;
+                background-image: linear-gradient(to bottom right, #45a5ff, #ffffff);
+            }
+            header {
+                background-color: #2072ff92;
+                color:white;
+                padding: 20px;
+                text-align:center;
+            }
+            nav {
+                margin-top: 15px;
+                display: flex;
+            }
+            nav a {
+                color:white;
+                text-decoration:none;
+                margin: 15px;
+                font-size: 16px;
+            }
+
+            .Welcome {
+                background-color: #dbeafe;
+                text-align:center;
+                padding: 40px 20px;
+            }
+            .Welcome p {
+                font-size: 18px;
+            }
+            .btn {
+                display: inline-block;
+                background-color: #48a9cf;
+                color: white;
+                padding: 10px 20px;
+                text-decoration: none;
+                border-radius: 5px;
+                margin-top: 10px;
+            }
+
+            .events {
+                padding: 30px;
+                text-align: center;
+            }
+            .events-container {
+                display:flex;
+                gap: 20px;
+                justify-content: center;
+                flex-wrap:wrap;
+            }
+            .card {
+                background-color: rgb(174, 214, 243);
+                padding: 20px;
+                width: 30%;
+                border-radius: 10px;
+                box-shadow: 0 2px 8px gray;
+            }
+            #about {
+                padding: 30px;
+                text-align: center;
+                background-color: #f7fdd0;
+            }
+            footer {
+                background-color: #2072ff92;
+                color: white;
+                text-align: center;
+                padding: 20px;
+            }
+
+
+            @media screen and (min-width: 600px) and (max-width: 900px) {
+                .card {
+                    width: 45%;
+                }
+                nav a {
+                    margin: 8px;
+                }
+            }   
+
+
+            @media screen and (max-width: 599px) {
+                header {
+                    padding: 15px;
+                }
+                nav a {
+                    display: inline-block;
+                    margin: 8px;
+                    font-size: 14px;
+                }
+                .welcome {
+                    padding: 25px 10px;
+                }
+                .event-container {
+                    flex-direction: column;
+                }
+                .card {
+                    width:100%;
+                }
+                .events {
+                    padding:15px;
+                }
+            }
+        </style>
+    </head>
+    <body>
+        <header>
+            <h1>College Tech Fest</h1>
+            <nav>
+                <a href="#Home">Home</a>
+                <a href="#About">About</a>
+                <a href="#Events">Events</a>
+                <a href="#Contact">Contact</a>
+            </nav>
+        </header>
+        <section class="events" id="Home">
+            <h2>Welcome to TechFest 2026</h2>
+            <P>
+                Join us for an unforgettable experience at TechFest 2026, where innovation meets creativity. Explore a wide range of events, workshops, and competitions designed to inspire and challenge participants from all backgrounds. Whether you're a tech enthusiast, a budding entrepreneur, or simply curious about the latest in technology, TechFest 2026 has something for everyone.
+            </P>
+            <a href="#events" class="btn">Register Now</a>
+        </section>
+        <section class="events" id="Events">
+            <h2>Upcoming Events</h2>
+            <div class="events-container">
+                <div class="card">
+                    <h3>Workshop on AI</h3>
+                    <p>Learn about the latest advancements in Artificial Intelligence.</p>
+                    <p><b>Date:</b> December 15, 2026</p>
+                    <a href="#contact" class="btn">Register</a>
+                </div>
+                <div class="card">
+                    <h3>Startup Pitch Competition</h3>
+                    <p>Present your startup ideas to a panel of investors.</p>
+                    <p><b>Date:</b> December 16, 2026</p>
+                    <a href="#contact" class="btn">Register</a>
+                </div>
+                <div class="card">
+                    <h3>Coding Competition</h3>
+                    <p>Collaborate with peers to solve real-world problems in a 24-hour coding marathon.</p>
+                    <p><b>Date:</b> December 17, 2026</p>
+                    <a href="#contact" class="btn">Register</a>
+                </div>
+                <div class="card">
+                    <h3>Robotics</h3>
+                    <p>Explore the world of robotics and build innovative machines.</p>
+                    <p><b>Date:</b> December 18, 2026</p>
+                    <a href="#contact" class="btn">Register</a>
+                </div>
+            </div>
+        </section>
+        <section id="About">
+            <h2>About TechFest 2026</h2>
+            <p>
+                TechFest 2026 is a premier technology festival that brings together innovators, entrepreneurs, and tech enthusiasts from around the world. Join us for a week of inspiring talks, hands-on workshops, and networking opportunities. Our mission is to foster creativity, collaboration, and innovation in the tech community.
+            </p>
+        </section>
+        <section id="Contact">
+            <h2>Contact Us</h2>
+            <p>If you have any questions or need further information, please reach out to us:</p>
+            <p>Email: <a href="mailto:techfest@example.com">techfest@example.com</a></p>
+        </section>
+        <footer id="contact">
+            <h2>Contact Us</h2>
+            <p>
+                Email: techfest@example.com
+            </p>
+            <p>
+                2026 College Tech Fest. All rights reserved.
+            </p>
+
+        </footer>
+    </body>
+</html>
